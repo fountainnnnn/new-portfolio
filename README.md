@@ -6,17 +6,37 @@ One VPS-hosted repo for the portfolio frontends, backends, services, and deploym
 
 ```txt
 apps/
-  # Frontend apps copied here.
+  portfolio-website/
 
 services/
-  # Backend/API/worker services copied here.
+  coding-quiz/
+  file-chat-assistant/
+  mock-generator/
+  quiz-generator/
 
 projects/
-  # Local projects, demos, experiments, and source material copied here.
+  auto-dashboard/
+  covid-cnn/
+  agentlabs/
 
 infra/
   # Reverse proxy and VPS configuration.
 ```
+
+## Imported Sources
+
+| Destination | Source |
+| --- | --- |
+| `apps/portfolio-website` | `local\Personal Projects\portfolio-website` |
+| `services/coding-quiz` | `local\Personal Projects\backend-apis\coding-quiz` |
+| `services/file-chat-assistant` | `local\Personal Projects\backend-apis\file-chat-assistant` |
+| `services/mock-generator` | `local\Personal Projects\backend-apis\mock-generator` |
+| `services/quiz-generator` | `local\Personal Projects\backend-apis\quiz-generator` |
+| `projects/auto-dashboard` | `local\Personal Projects\auto-dashboard` |
+| `projects/covid-cnn` | `local\Personal Projects\Covid CNN\Covid-CNN` |
+| `projects/agentlabs` | `local\Hackathons\AgentLabs` |
+
+Generated folders, dependency folders, virtualenvs, model weights, caches, and local datasets are intentionally excluded from Git.
 
 ## Deploy Shape
 
