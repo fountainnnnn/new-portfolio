@@ -8,6 +8,7 @@ export function Competitions() {
       <div className="sh"><h2 className="title" id="hon-h">Competitions</h2><p>Olympiads and hackathons</p></div>
       <div className="wgrid" data-perch="wins">
         <div className="lead-win"><div><b>Bronze medal</b><span>National Olympiad in Artificial Intelligence 2026</span><span>AI Singapore</span></div><img src="/img/awards/noai-bronze.jpg" alt="NOAI 2026 bronze certificate of achievement and medal" loading="lazy" /></div>
+        <div className="wide"><b>Global Nominee</b><span>NASA Space Apps Challenge 2026</span><p>Built HeyMars solo: a 3D map of Mars with an agent that plans crew walks.</p></div>
         <div><b>Top 3</b><span>'SUP Build 2026</span><p>Built SUPAgent in 12 hours.</p></div>
         <div><b>Top 3</b><span>OpenClaw Hackathon</span><p>Built GrowthLab News.</p></div>
       </div>

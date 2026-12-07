@@ -8,13 +8,13 @@
 - Role: Full-stack AI Developer / Data Scientist
 - Studying: Diploma in Applied AI & Analytics, Singapore Polytechnic
 - Award: Bronze medal, National Olympiad in Artificial Intelligence (NOAI) 2026, AI Singapore
-- Hackathons: Top 3 at 'SUP Build 2026 (SUPAgent), Top 3 at the OpenClaw Hackathon (GrowthLab News), PolyFinTech 2026 finalist (ESG Evidence Engine)
+- Hackathons: Global Nominee at the NASA Space Apps Challenge 2026 (HeyMars), Top 3 at 'SUP Build 2026 (SUPAgent), Top 3 at the OpenClaw Hackathon (GrowthLab News), PolyFinTech 2026 finalist (ESG Evidence Engine)
 - Certified: AWS Certified AI Practitioner, NVIDIA Fundamentals of Deep Learning, Hugging Face LLM Post Training, IBM Machine Learning and Deep Learning, and 25 more
 
 ## Experience
-- Influencees: Founding Product & AI Engineer (Sep 2026 to now). Agentic AI features end to end: AI assistants, tool integrations, orchestration workflows, backend, frontend and APIs.
+- Influencees: Founding Product & AI Engineer (Sep 2026 to now). Built from scratch one inbox for 6 channels (WhatsApp, Instagram, Messenger, LinkedIn, TikTok, Gmail), whose launch lifted conversion about 30%; rebuilt Ai-kyo, the creator AI assistant, as an intent-routed agent with tool use; led the overhaul of the brand creator discovery agent across 4,000+ creators.
 - Reyolk: Founder (Sep 2026 to now). An AI-assisted platform that runs a small business's operations from one place. https://reyolk.app
-- SP Data Science & Analytics Centre: Full-Stack AI Engineer, intern (Mar 2026 to now). An Azure RAG chatbot for EM Services, a town council managing agent, and an LLM system that grades Power BI dashboards.
+- SP Data Science & Analytics Centre: Full-Stack AI Engineer, intern (Mar 2026 to now). An Azure RAG chatbot for EM Services, a town council managing agent; an LLM system that grades Power BI dashboards; a fully local virtual try-on system; and an on-device AI photo booth for SP Open House.
 - PetaniAI: AI Researcher / Developer (May to Aug 2026). Tested new AI models and systems and built prototypes on the strongest.
 - Singapore Polytechnic, School of Computing: Student Developer (Sep 2025 to Feb 2026). SPOH Chatbot, a paid client project: an end-to-end generative AI chatbot on the cloud, presented to SP's Deputy Principal and hundreds of staff.
 
