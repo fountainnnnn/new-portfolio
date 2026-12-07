@@ -4,6 +4,8 @@
 .wgrid b { display: block; font-family: var(--serif); font-weight: 400; font-size: 30px; line-height: 1.1; }
 .wgrid span { display: block; margin-top: 6px; font-size: var(--t-small); color: var(--muted); }
 .wgrid p { margin-top: 18px; font-size: 15px; color: var(--body); }
+.wgrid .lead-win { grid-row: span 2; }
+.wgrid .wide { grid-column: span 2; }
 .wgrid .lead-win { background: var(--ink); border-color: var(--ink); color: var(--paper); }
 .wgrid .lead-win b { font-size: clamp(36px, 3.6vw, 52px); color: #d39b6a; }
 .wgrid .lead-win span { color: #b9b4aa; }
@@ -25,6 +27,7 @@ dialog.cert-view::backdrop { background: rgba(20,19,17,.82); }
 dialog.cert-view img { max-height: 86vh; width: auto; border-radius: 6px; }
 @media (max-width: 960px) {
   .wgrid { grid-template-columns: 1fr; }
+  .wgrid .lead-win, .wgrid .wide { grid-row: auto; grid-column: auto; }
   .cgrid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 520px) { .cgrid { grid-template-columns: 1fr; } }
