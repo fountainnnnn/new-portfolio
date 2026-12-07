@@ -8,7 +8,7 @@
 - Role: Full-stack AI Developer / Data Scientist
 - Studying: Diploma in Applied AI & Analytics, Singapore Polytechnic
 - Award: Bronze medal, National Olympiad in Artificial Intelligence (NOAI) 2026, AI Singapore
-- Hackathons: Global Nominee at the NASA Space Apps Challenge 2026 (HeyMars), Top 3 at 'SUP Build 2026 (SUPAgent), Top 3 at the OpenClaw Hackathon (GrowthLab News), PolyFinTech 2026 finalist (ESG Evidence Engine)
+- Hackathons: Global Nominee and top 3 in Singapore at the NASA Space Apps Challenge 2026 (HeyMars), Top 3 at 'SUP Build 2026 (SUPAgent), Top 3 at the OpenClaw Hackathon (GrowthLab News), PolyFinTech 2026 finalist (ESG Evidence Engine)
 - Certified: AWS Certified AI Practitioner, NVIDIA Fundamentals of Deep Learning, Hugging Face LLM Post Training, IBM Machine Learning and Deep Learning, and 25 more
 
 ## Experience
