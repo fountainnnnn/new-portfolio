@@ -16,7 +16,7 @@ drag-and-drop ordering) with DeepSeek through the OpenAI SDK, keeps answers serv
 and checks submissions against them.
 
 The public portfolio proxies `/api/coding-quiz/*` to this service over Railway private
-networking (see `/RAILWAY.md`). CORS only allows `https://ngyuhang.com`.
+networking. CORS only allows `https://ngyuhang.com`.
 
 ## Features
 

@@ -55,3 +55,13 @@ qa-artifacts/
 *.onnx
 *.safetensors
 *.ckpt
+
+# Internal working docs and agent tooling stay local.
+.agents/
+/DESIGN.md
+/PRODUCT.md
+/RAILWAY.md
+/VERIFY.md
+/projects/auto-dashboard/refactor.md
+AGENTS.md
+CLAUDE.md

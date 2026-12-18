@@ -15,7 +15,7 @@ Upload a document or an image of a page, then ask questions about it. Answers co
 from DeepSeek (OpenAI-compatible SDK) and cite the pages they used, e.g. `[p. 3]`.
 
 The public portfolio proxies `/api/file-chat-assistant/*` to this service over Railway
-private networking (see `/RAILWAY.md`). The service itself only allows CORS from
+private networking. The service itself only allows CORS from
 `https://ngyuhang.com`.
 
 ## Features

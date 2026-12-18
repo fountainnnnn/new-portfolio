@@ -57,9 +57,7 @@ These are shown on the portfolio projects page but are not copied into this repo
 
 The repository root deploys the public portfolio directly. Each dynamic
 project/API is a separate private Railway service built from this same
-repository. See
-[RAILWAY.md](RAILWAY.md) for the exact service roots, config paths, ports, and
-reference variables.
+repository.
 
 The portfolio server is the public entry point. It serves the static portfolio,
 proxies project APIs under `/api/...`, and proxies Decidr Auto Dashboard under
